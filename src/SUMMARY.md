@@ -2,7 +2,8 @@
 
 * [目录](README.md)
 * [佛](Buddhism/README.md)
-  * [金刚经](Buddhism/JinGangJing.md)
+  * [金刚经](Buddhism/JinGangJing/README.md)
+    * [嘉兴藏本](Buddhism/JinGangJing/JiaXing.md)
   * [心经](Buddhism/XinJing.md)
   * [四十二章经](Buddhism/FortyTwoSutra.md)
   * [坛经](Buddhism/TanJing.md)
